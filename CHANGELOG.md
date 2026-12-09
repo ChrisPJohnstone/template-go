@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.5.0](https://github.com/ChrisPJohnstone/template-go/compare/v1.4.0...v1.5.0) (2026-12-09)
+
+
+### Features
+
+* readme & contributing updates ([#18](https://github.com/ChrisPJohnstone/template-go/issues/18)) ([14f1141](https://github.com/ChrisPJohnstone/template-go/commit/14f1141c534469d8ab657f5f815391019650895c))
+
+
+### Bug Fixes
+
+* fixed make lint being uncallable from other dirs ([#27](https://github.com/ChrisPJohnstone/template-go/issues/27)) ([3408137](https://github.com/ChrisPJohnstone/template-go/commit/3408137a8fbb93fbb292a3f00b889910c376c83f))
+
 ## [1.5.0](https://github.com/ChrisPJohnstone/template-go/compare/v1.4.0...v1.5.0) (2026-10-23)
 
 
